@@ -1,0 +1,854 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "programs": "Programs",
+    "admissions": "Admissions",
+    "campusLife": "Campus Life",
+    "news": "News & Events",
+    "contact": "Contact",
+    "enroll": "Enroll Now"
+  },
+  "footer": {
+    "tagline": "Where Little Linguists Grow. Providing world-class multilingual education since day one.",
+    "quickLinks": "Quick Links",
+    "links": {
+      "about": "About Us",
+      "programs": "Programs",
+      "admissions": "Admissions",
+      "campusLife": "Campus Life",
+      "news": "News & Events",
+      "contact": "Contact",
+      "parentResources": "Parent Resources",
+      "gallery": "Gallery",
+      "alumni": "Alumni & Outstanding Students"
+    },
+    "programs": "Programs",
+    "programList": {
+      "primary": "Primary School",
+      "middle": "Middle School",
+      "high": "High School",
+      "ib": "IB Diploma"
+    },
+    "contactInfo": "Contact Info",
+    "address": "35211 Delta Language Schools – Talkha – Dakhlia – Egypt",
+    "hours": "Sun – Thu: 8:00 AM – 3:00 PM",
+    "copyright": "© {{year}} Delta International Language Schools. All rights reserved.",
+    "brandName": "Delta International Language Schools"
+  },
+  "index": {
+    "heroBadge": "✨ Where Little Linguists Grow",
+    "heroTitle": "Unlock a World of",
+    "heroTitleHighlight": "Languages",
+    "heroDesc": "Give your child the gift of language. Our play-based KG and Primary programs make learning English, French, and German an exciting adventure!",
+    "enrollToday": "Enroll Today",
+    "ourPrograms": "Our Programs",
+    "stats": {
+      "coreLanguages": "Core Languages",
+      "nationalities": "Nationalities",
+      "teacherRatio": "Teacher-Student Ratio",
+      "funGuaranteed": "Fun Guaranteed!"
+    },
+    "whyDILS": "Why DILS",
+    "whySubtitle": "We create a joyful and supportive space where children naturally develop their language skills while playing and exploring.",
+    "features": {
+      "multilingual": {
+        "title": "Multilingual Environment",
+        "desc": "Full immersion in English, French, and German with native-speaking teachers."
+      },
+      "playBased": {
+        "title": "Play-Based Learning",
+        "desc": "Our curriculum is built on fun, engaging activities that kids love."
+      },
+      "nurturing": {
+        "title": "Nurturing Educators",
+        "desc": "Passionate, experienced teachers dedicated to your child's growth and happiness."
+      },
+      "literacy": {
+        "title": "Early Literacy Focus",
+        "desc": "Developing strong reading and writing skills in multiple languages from day one."
+      }
+    },
+    "testimonials": {
+      "title": "What Parents Say",
+      "subtitle": "Hear from the families who trust us with their children's education.",
+      "faqsLink": "FAQs & Interview Guide"
+    },
+    "exploreMore": "Explore More",
+    "exploreSubtitle": "Discover more about life at DILS.",
+    "photoGallery": "Photo Gallery",
+    "photoGalleryDesc": "Browse 25+ photos of our students in action.",
+    "alumniTitle": "Alumni & Outstanding Students",
+    "alumniDesc": "Meet our proud graduates and star achievers.",
+    "ctaTitle": "Start Your Child's Language Adventure!",
+    "ctaDesc": "See our vibrant classrooms in action and meet our amazing teachers. Schedule a tour or enroll today!",
+    "enrollNow": "Enroll Now",
+    "scheduleATour": "Schedule a Tour",
+    "testimonialsList": [
+      {
+        "name": "Fatma El-Sayed",
+        "grade": "KG2 Parent",
+        "text": "My daughter's confidence in speaking English and French has grown tremendously. The teachers are incredibly nurturing and professional."
+      },
+      {
+        "name": "Ahmed Hassan",
+        "grade": "Primary 3 Parent",
+        "text": "Delta Schools provided the perfect balance of academics and fun. My son looks forward to going to school every single day!"
+      },
+      {
+        "name": "Mona Khalil",
+        "grade": "Preparatory 1 Parent",
+        "text": "The multilingual environment and the small class sizes make a real difference. We've seen remarkable progress in all three languages."
+      },
+      {
+        "name": "Heba Mostafa",
+        "grade": "KG1 Parent",
+        "text": "From the very first day, my child felt at home. The warm and welcoming atmosphere, combined with the structured language immersion, exceeded all our expectations."
+      },
+      {
+        "name": "Omar Farouk",
+        "grade": "Primary 5 Parent",
+        "text": "The dedication of the teachers is outstanding. My son has developed a genuine love for learning languages, and his German skills have impressed the whole family!"
+      }
+    ]
+  },
+  "about": {
+    "pageTitle": "About DILS",
+    "pageSubtitle": "We are a passionate team of educators dedicated to making language learning a joyful and natural part of childhood.",
+    "schoolDirector": "School Director",
+    "directorName": "Dr. Galal El-Far",
+    "directorTitle": "General Director of Delta International Language Schools",
+    "directorBio1": "Dr. Galal El-Far is a distinguished educator with over 25 years of experience in the field of international education. He holds a Doctorate in Educational Leadership from Cairo University and has dedicated his career to advancing multilingual education in Egypt.",
+    "directorBio2": "Before founding DILS, Dr. El-Far served as a senior educational consultant for the Ministry of Education and held leadership positions at several prestigious international schools in the Delta region. His vision of creating a school where children could master multiple languages through immersive, play-based learning led to the establishment of DILS.",
+    "directorBio3": "Under his leadership, DILS has grown into one of the most respected language schools in Dakahlia, known for its innovative curriculum, outstanding faculty, and commitment to nurturing well-rounded, globally-minded students. Dr. El-Far continues to inspire both students and staff with his passion for excellence in education.",
+    "ourMission": "Our Mission",
+    "missionTitle": "DILS Mission Statement",
+    "missionIntro": "Developing a citizen who:",
+    "missionItems": [
+      "Is committed to the principles and noble values of our society.",
+      "Is a team player who respects others and communicates with them.",
+      "Is aware of his/her rights, duties and responsibilities.",
+      "Is a self-directed learner who thinks creatively.",
+      "Manages in an ever-changing world and absorbs the technology progress."
+    ],
+    "visionTitle": "DILS Vision Statement",
+    "visionText": "Our schools aspire to occupy a prominent status among other private schools through implementing quality performance standards in different stages and communicating actively with parents and civil society organizations.",
+    "values": {
+      "joyful": {
+        "title": "Joyful Learning",
+        "desc": "We believe learning should be a happy, exciting adventure every single day."
+      },
+      "global": {
+        "title": "Global Community",
+        "desc": "We celebrate diversity and foster friendships between children from all over the world."
+      },
+      "curiosity": {
+        "title": "Curiosity & Creativity",
+        "desc": "We encourage children to ask questions, explore ideas, and express themselves."
+      }
+    }
+  },
+  "programs": {
+    "pageTitle": "Scholastic",
+    "pageSubtitle": "World-class education from K.G through Secondary, preparing students for success in a global society.",
+    "learnMore": "Learn More",
+    "subjectAreas": "Subject Areas",
+    "subjectSubtitle": "Comprehensive curriculum covering all essential disciplines with expert instruction and modern facilities.",
+    "facilitiesTitle": "State-of-the-Art Facilities",
+    "facilitiesDesc": "Our campus features cutting-edge facilities designed to enhance learning across all disciplines.",
+    "facilitiesList": [
+      "Modern science and computer laboratories",
+      "Extensive library and research center",
+      "Professional arts and music studios",
+      "Olympic-standard sports facilities"
+    ],
+    "campusTour": "Campus Tour",
+    "programs": {
+      "primary": {
+        "age": "Ages 5-11",
+        "title": "Primary School",
+        "desc": "Foundation years focusing on literacy, numeracy, and social development through inquiry-based learning.",
+        "features": [
+          "Cambridge Primary",
+          "Bilingual Education",
+          "STEAM Integration",
+          "Character Development"
+        ]
+      },
+      "middle": {
+        "age": "Ages 11-14",
+        "title": "Middle School",
+        "desc": "Comprehensive curriculum preparing students for advanced studies with emphasis on critical thinking.",
+        "features": [
+          "Cambridge Lower Secondary",
+          "Project-Based Learning",
+          "Leadership Programs",
+          "Global Perspectives"
+        ]
+      },
+      "high": {
+        "age": "Ages 14-16",
+        "title": "High School",
+        "desc": "Rigorous academic program with diverse subject choices and university preparation focus.",
+        "features": [
+          "IGCSE Curriculum",
+          "Advanced Sciences",
+          "Humanities & Arts",
+          "Career Counseling"
+        ]
+      },
+      "ib": {
+        "age": "Ages 16-18",
+        "title": "IB Diploma",
+        "desc": "Internationally recognized program developing well-rounded students ready for top universities.",
+        "features": [
+          "6 Subject Groups",
+          "Extended Essay",
+          "Theory of Knowledge",
+          "CAS Activities"
+        ]
+      }
+    },
+    "subjects": {
+      "languages": {
+        "label": "Languages",
+        "stat": "8 Languages"
+      },
+      "math": {
+        "label": "Mathematics",
+        "stat": "All Levels"
+      },
+      "sciences": {
+        "label": "Sciences",
+        "stat": "Lab-Based"
+      },
+      "arts": {
+        "label": "Arts",
+        "stat": "Visual & Performing"
+      },
+      "music": {
+        "label": "Music",
+        "stat": "Individual & Group"
+      },
+      "social": {
+        "label": "Social Studies",
+        "stat": "Global Focus"
+      }
+    }
+  },
+  "admissions": {
+    "pageTitle": "Admissions",
+    "pageSubtitle": "Begin your journey with Delta International Language Schools. We welcome students from all backgrounds and nationalities.",
+    "processTitle": "Admission Process",
+    "processSubtitle": "Our streamlined admission process makes it easy for families to join our community.",
+    "steps": {
+      "submit": {
+        "title": "Submit Application",
+        "desc": "Complete our online application form with required documents."
+      },
+      "schedule": {
+        "title": "Schedule Assessment",
+        "desc": "Book an assessment date convenient for your family."
+      },
+      "campus": {
+        "title": "Campus Visit",
+        "desc": "Tour our facilities and meet with our admissions team."
+      },
+      "decision": {
+        "title": "Receive Decision",
+        "desc": "Get your admission decision within 2 weeks."
+      }
+    },
+    "requiredDocs": "Required Documents",
+    "docsIntro": "Please prepare the following documents for your application:",
+    "documents": [
+      "Completed application form",
+      "Birth certificate copy",
+      "Previous school reports (last 2 years)",
+      "Passport-size photographs",
+      "Medical records and immunization certificate",
+      "Parent/Guardian identification"
+    ],
+    "rollingAdmissions": "Rolling Admissions",
+    "rollingDesc": "Applications accepted year-round",
+    "financialAid": "Financial Aid",
+    "financialDesc": "Scholarships available",
+    "inquiryForm": "Inquiry Form",
+    "parentName": "Parent/Guardian Name *",
+    "email": "Email Address *",
+    "phone": "Phone Number *",
+    "studentName": "Student Name *",
+    "gradeLevel": "Grade Level *",
+    "selectGrade": "Select Grade",
+    "gradePrimary": "Primary School (Ages 5-11)",
+    "gradeMiddle": "Middle School (Ages 11-14)",
+    "gradeHigh": "High School (Ages 14-16)",
+    "gradeIB": "IB Diploma (Ages 16-18)",
+    "messagePlaceholder": "Any questions or additional information...",
+    "message": "Message",
+    "submit": "Submit Inquiry",
+    "submitting": "Submitting...",
+    "toastTitle": "Inquiry Submitted!",
+    "toastDesc": "We'll get back to you within 48 hours.",
+    "validation": {
+      "parentNameMin": "Parent name must be at least 3 characters",
+      "emailInvalid": "Invalid email address",
+      "phoneMin": "Phone number must be at least 10 digits",
+      "phoneMax": "Phone number must be at most 15 digits",
+      "studentNameMin": "Student name must be at least 3 characters",
+      "gradeRequired": "Please select a grade level"
+    }
+  },
+  "campusLife": {
+    "pageTitle": "Campus Life",
+    "pageSubtitle": "A vibrant community where students grow, explore passions, and create lifelong memories.",
+    "photoAlbum": "Photo Album",
+    "photoSubtitle": "Explore our campus moments.",
+    "photos": "Photos",
+    "activitiesBadge": "100+ Activities & Clubs",
+    "activitiesTitle": "Extracurricular Activities",
+    "activitiesSubtitle": "Discover your passions and develop new skills through our diverse range of activities.",
+    "activities": {
+      "performingArts": {
+        "title": "Performing Arts",
+        "desc": "Orchestra, choir, drama, and dance programs with regular performances and competitions."
+      },
+      "visualArts": {
+        "title": "Visual Arts",
+        "desc": "Painting, sculpture, photography, and digital arts in state-of-the-art studios."
+      },
+      "cultural": {
+        "title": "Cultural Clubs",
+        "desc": "Celebrate diversity through cultural events, language clubs, and international festivals."
+      },
+      "stem": {
+        "title": "STEM Clubs",
+        "desc": "Robotics, coding, science olympiad, and innovation challenges for future leaders."
+      },
+      "community": {
+        "title": "Community Service",
+        "desc": "Make a difference through volunteer programs and social responsibility initiatives."
+      },
+      "sportsAthletics": {
+        "title": "Sports & Athletics",
+        "desc": "Comprehensive sports program including soccer, basketball, swimming, and track & field."
+      },
+      "reading": {
+        "title": "Reading Club",
+        "desc": "Fostering a love for reading through book discussions, storytelling sessions, and author visits."
+      },
+      "media": {
+        "title": "Media & Journalism",
+        "desc": "Student-run newspaper, photography club, and video production for school events and projects."
+      },
+      "environment": {
+        "title": "Environmental Club",
+        "desc": "Gardening projects, recycling initiatives, and nature exploration to build eco-conscious citizens."
+      }
+    },
+    "albums": [
+      "School Day",
+      "Academic Excellence",
+      "Creative Arts",
+      "Sports & Athletics",
+      "Community Events",
+      "Campus Views",
+      "Art & Creativity",
+      "STEM & Innovation",
+      "Aquatics Program"
+    ]
+  },
+  "news": {
+    "pageTitle": "News & Events",
+    "pageSubtitle": "What's happening at DILS? Check out our latest stories and adventures.",
+    "readMore": "Read More →",
+    "articles": [
+      {
+        "category": "Campus Events",
+        "date": "October 25, 2025",
+        "title": "Show and Tell Event",
+        "desc": "Under the patronage of Dr. Galal El-Far, the General Director of the Schools, the Grade 1 students of the English Department presented a Show and Tell event, where students confidently shared their items and expressed their ideas in English."
+      },
+      {
+        "category": "School News",
+        "date": "October 15, 2025",
+        "title": "New Community Garden for our Little Sprouts",
+        "desc": "Our KG classes have started a new community garden project! They will be learning about plants, nature, and responsibility while growing their own vegetables."
+      },
+      {
+        "category": "Performances",
+        "date": "September 28, 2025",
+        "title": "Primary Students Shine in \"The Little Polyglot\"",
+        "desc": "Our primary school students put on a fantastic performance of their original play, \"The Little Polyglot.\" The show was performed in three different languages!"
+      },
+      {
+        "category": "Sports",
+        "date": "September 10, 2025",
+        "title": "Annual Inter-School Sports Championship",
+        "desc": "DILS students competed in the regional inter-school sports championship, bringing home medals in soccer, basketball, and track & field events."
+      },
+      {
+        "category": "Academics",
+        "date": "August 30, 2025",
+        "title": "Science Fair Winners Announced",
+        "desc": "Students from Preparatory 2 and 3 showcased innovative science projects at the annual science fair. Three projects were selected to represent DILS at the national level."
+      },
+      {
+        "category": "Campus Events",
+        "date": "August 15, 2025",
+        "title": "Welcome Back to School Celebration",
+        "desc": "DILS welcomed students back with a fun-filled orientation day featuring games, activities, and meet-your-teacher sessions for all grade levels."
+      },
+      {
+        "category": "Arts & Culture",
+        "date": "July 20, 2025",
+        "title": "Art Exhibition: Colors of Our World",
+        "desc": "Students displayed their artwork in a stunning exhibition that celebrated cultural diversity and creative expression through painting, sculpture, and mixed media."
+      },
+      {
+        "category": "Graduation",
+        "date": "June 30, 2025",
+        "title": "Class of 2025 Graduation Ceremony",
+        "desc": "A heartfelt ceremony honoring the graduating class of 2025. Students, parents, and teachers celebrated years of hard work and achievement together."
+      },
+      {
+        "category": "Cultural Events",
+        "date": "June 15, 2025",
+        "title": "International Day Celebrations",
+        "desc": "Students representing over 10 nationalities dressed in traditional attire, performed cultural dances, and shared food from their home countries in a vibrant celebration of diversity."
+      }
+    ]
+  },
+  "contact": {
+    "pageTitle": "Contact Us",
+    "pageSubtitle": "We'd love to hear from you. Reach out to learn more about our schools.",
+    "visitUs": "Visit Us",
+    "callUs": "Call Us",
+    "emailUs": "Email Us",
+    "officeHours": "Office Hours",
+    "officeHoursDetail": "Sunday – Thursday 8:00 AM to 3:00 PM",
+    "sendMessage": "Send Us a Message",
+    "fullName": "Full Name *",
+    "email": "Email Address *",
+    "phone": "Phone Number",
+    "subject": "Subject *",
+    "selectSubject": "Select a subject",
+    "subjectAdmissions": "Admissions Inquiry",
+    "subjectTour": "Campus Tour Request",
+    "subjectPrograms": "Program Information",
+    "subjectGeneral": "General Question",
+    "subjectOther": "Other",
+    "messageLabel": "Message *",
+    "messagePlaceholder": "How can we help you?",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "toastTitle": "Message Sent!",
+    "toastDesc": "We'll respond within 24 hours.",
+    "findUs": "Find Us",
+    "scheduleVisit": "Schedule a Visit",
+    "scheduleDesc": "Experience our campus firsthand! Schedule a personalized tour to meet our faculty, explore our facilities, and see why DILS is the right choice for your family.",
+    "bookTour": "Book a Campus Tour"
+  },
+  "enroll": {
+    "pageTitle": "Enrollment & Fees",
+    "pageSubtitle": "View schedules, tuition fees, and payment deadlines for each grade level at Delta International Language Schools.",
+    "weeklySchedule": "Weekly Schedule",
+    "subject": "Subject",
+    "periodsPerWeek": "Periods / Week",
+    "total": "Total",
+    "tuitionFees": "Tuition & Fees",
+    "paymentDeadlines": "Payment Deadlines",
+    "applyNow": "Apply Now for",
+    "grades": {
+      "kg": {
+        "label": "KG",
+        "fullName": "Kindergarten (Ages 4–6)"
+      },
+      "primary": {
+        "label": "Primary",
+        "fullName": "Primary School (Ages 6–12)"
+      },
+      "preparatory": {
+        "label": "Preparatory",
+        "fullName": "Preparatory School (Ages 12–15)"
+      },
+      "secondary": {
+        "label": "Secondary",
+        "fullName": "Secondary School (Ages 15–18)"
+      }
+    },
+    "feeLabels": {
+      "tuition": "Tuition",
+      "registration": "Registration",
+      "books": "Books",
+      "uniform": "Uniform",
+      "bus": "Bus"
+    },
+    "deadlines": {
+      "earlyBird": {
+        "label": "Early Bird Registration",
+        "note": "10% discount on tuition"
+      },
+      "regular": {
+        "label": "Regular Registration",
+        "note": "Standard fees apply"
+      },
+      "firstInstallment": {
+        "label": "First Installment Due",
+        "note": "50% of tuition"
+      },
+      "secondInstallment": {
+        "label": "Second Installment Due",
+        "note": "Remaining 50%"
+      }
+    },
+    "subjects": {
+      "Arabic Language": "Arabic Language",
+      "English Language": "English Language",
+      "French / German": "French / German",
+      "Mathematics": "Mathematics",
+      "Arts & Crafts": "Arts & Crafts",
+      "Physical Education": "Physical Education",
+      "Music & Movement": "Music & Movement",
+      "Free Play / Discovery": "Free Play / Discovery",
+      "Science": "Science",
+      "Social Studies": "Social Studies",
+      "ICT": "ICT",
+      "Art & Music": "Art & Music",
+      "Science (Physics, Chemistry, Biology)": "Science (Physics, Chemistry, Biology)",
+      "Physics": "Physics",
+      "Chemistry": "Chemistry",
+      "Biology": "Biology",
+      "Social Studies / Philosophy": "Social Studies / Philosophy"
+    },
+    "days": {
+      "Sunday – Thursday": "Sunday – Thursday"
+    },
+    "optional": "(optional)",
+    "dates": {
+      "march31": "March 31, 2026",
+      "june15": "June 15, 2026",
+      "august1": "August 1, 2026",
+      "december1": "December 1, 2026"
+    }
+  },
+  "parentResources": {
+    "pageTitle": "Parent Resources",
+    "pageSubtitle": "Frequently asked questions and everything you need to know about the parent interview process.",
+    "interviewTitle": "Parent Interview Preparation",
+    "interviewDesc": "As part of our admissions process, we conduct a brief interview with parents to better understand your family's values and your child's needs. Below are the types of questions you can expect.",
+    "faqTitle": "Frequently Asked Questions",
+    "categories": {
+      "family": {
+        "title": "Family Background",
+        "questions": [
+          "Can you tell us about your family structure and home environment?",
+          "What languages are spoken at home?",
+          "How would you describe your child's relationship with siblings or other family members?"
+        ]
+      },
+      "development": {
+        "title": "Child's Development",
+        "questions": [
+          "What are your child's strengths and areas where they may need support?",
+          "Does your child have any special needs or medical conditions we should be aware of?",
+          "How does your child interact with other children in social settings?"
+        ]
+      },
+      "expectations": {
+        "title": "Educational Expectations",
+        "questions": [
+          "Why did you choose Delta International Language Schools for your child?",
+          "What are your expectations regarding your child's education and development?",
+          "How do you plan to support your child's learning at home?"
+        ]
+      },
+      "values": {
+        "title": "Values & Discipline",
+        "questions": [
+          "What values are most important to your family?",
+          "How do you handle discipline and behavioural challenges at home?",
+          "What role do you believe parents should play in a child's school life?"
+        ]
+      }
+    },
+    "faqs": [
+      {
+        "q": "What languages are taught at Delta International Language Schools?",
+        "a": "We offer full immersion in English, French, and German from Kindergarten through Secondary. Native-speaking teachers lead each language program to ensure authentic fluency development."
+      },
+      {
+        "q": "What is the student-to-teacher ratio?",
+        "a": "We maintain a 1:6 teacher-to-student ratio to ensure personalized attention and a nurturing learning environment for every child."
+      },
+      {
+        "q": "What curriculum does the school follow?",
+        "a": "Our curriculum blends the Egyptian national framework with international standards. We also offer the IB Diploma Programme for Secondary students seeking globally recognized qualifications."
+      },
+      {
+        "q": "Are there extracurricular activities available?",
+        "a": "Yes! We offer a wide range of activities including sports teams, arts and music programs, science clubs, debate societies, and community service initiatives."
+      },
+      {
+        "q": "What are the school hours?",
+        "a": "School hours are Sunday through Thursday, 8:00 AM to 3:00 PM. After-school activities and tutoring sessions are available until 4:30 PM."
+      },
+      {
+        "q": "How can I track my child's academic progress?",
+        "a": "Parents receive termly report cards and have access to our parent portal for real-time updates. We also hold parent-teacher conferences twice per academic year."
+      },
+      {
+        "q": "Is transportation provided?",
+        "a": "Yes, we offer safe and reliable bus services covering Talkha and surrounding areas in Dakahlia Governorate. Routes and fees are available upon request."
+      },
+      {
+        "q": "What is the admission process?",
+        "a": "The process includes submitting an application, attending a parent interview, a student assessment (age-appropriate), and document verification. Visit our Admissions page for full details."
+      }
+    ]
+  },
+  "gallery": {
+    "pageTitle": "Photo Gallery",
+    "pageSubtitle": "Explore moments of joy, learning, and discovery at DILS.",
+    "all": "All",
+    "photos": [
+      {
+        "title": "Art Class",
+        "category": "Arts"
+      },
+      {
+        "title": "Soccer Practice",
+        "category": "Sports"
+      },
+      {
+        "title": "Science Experiment",
+        "category": "Academics"
+      },
+      {
+        "title": "Music Class",
+        "category": "Arts"
+      },
+      {
+        "title": "Library Time",
+        "category": "Academics"
+      },
+      {
+        "title": "Theater Performance",
+        "category": "Arts"
+      },
+      {
+        "title": "Computer Lab",
+        "category": "Technology"
+      },
+      {
+        "title": "School Garden",
+        "category": "Activities"
+      },
+      {
+        "title": "Swimming Lessons",
+        "category": "Sports"
+      },
+      {
+        "title": "Graduation Day",
+        "category": "Events"
+      },
+      {
+        "title": "Robotics Club",
+        "category": "Technology"
+      },
+      {
+        "title": "Basketball Game",
+        "category": "Sports"
+      },
+      {
+        "title": "Museum Field Trip",
+        "category": "Activities"
+      },
+      {
+        "title": "French Language Class",
+        "category": "Academics"
+      },
+      {
+        "title": "Arts & Crafts",
+        "category": "Arts"
+      },
+      {
+        "title": "Morning Assembly",
+        "category": "Events"
+      },
+      {
+        "title": "Lunch Time",
+        "category": "Activities"
+      },
+      {
+        "title": "Annual Sports Day",
+        "category": "Sports"
+      },
+      {
+        "title": "Cultural Day Celebration",
+        "category": "Events"
+      },
+      {
+        "title": "Math Activities",
+        "category": "Academics"
+      },
+      {
+        "title": "Classroom Learning",
+        "category": "Academics"
+      },
+      {
+        "title": "Sports Activities",
+        "category": "Sports"
+      },
+      {
+        "title": "Stage Performance",
+        "category": "Arts"
+      },
+      {
+        "title": "Science Lab",
+        "category": "Academics"
+      },
+      {
+        "title": "Community Garden",
+        "category": "Activities"
+      }
+    ],
+    "categories": {
+      "All": "All",
+      "Arts": "Arts",
+      "Sports": "Sports",
+      "Academics": "Academics",
+      "Technology": "Technology",
+      "Activities": "Activities",
+      "Events": "Events"
+    }
+  },
+  "alumni": {
+    "pageTitle": "Alumni & Outstanding Students",
+    "pageSubtitle": "Celebrating the achievements of our students past and present.",
+    "alumniTitle": "Our Proud Alumni",
+    "alumniSubtitle": "DILS graduates go on to excel in top universities and careers around the world.",
+    "graduatesSince": "Graduates Since Founding",
+    "outstandingTitle": "Outstanding Students",
+    "outstandingSubtitle": "Recognizing exceptional talent and achievement across academics, arts, and athletics.",
+    "communityTitle": "Join Our Alumni Network",
+    "communityText1": "Our alumni community stays connected through annual reunions, mentorship programs, and collaborative events. We believe that once a DILS student, always a DILS family member.",
+    "communityText2": "Alumni are invited to participate in career talks, share their experiences with current students, and contribute to the growth of our school community. Together, we continue to inspire the next generation of leaders.",
+    "students": [
+      {
+        "name": "Youssef El-Masry",
+        "graduation": "Class of 2018",
+        "current": "Computer Science, Cairo University",
+        "quote": "DILS gave me the confidence to pursue my dreams. The multilingual environment opened doors I never imagined possible."
+      },
+      {
+        "name": "Nour Abdel-Rahman",
+        "graduation": "Class of 2017",
+        "current": "Business Administration, AUC",
+        "quote": "The values and discipline I learned at DILS shaped who I am today. I'm forever grateful for the exceptional teachers."
+      },
+      {
+        "name": "Manar Mostafa",
+        "graduation": "Class of 2019",
+        "current": "Engineering, Ain Shams University",
+        "quote": "Winning the national science competition was a turning point. DILS believed in me before I believed in myself."
+      },
+      {
+        "name": "Sara El-Sayed",
+        "graduation": "Class of 2016",
+        "current": "Medicine, Mansoura University",
+        "quote": "The strong academic foundation at DILS prepared me for the rigor of medical school. I owe my success to this school."
+      },
+      {
+        "name": "Amira Soliman",
+        "graduation": "Class of 2015",
+        "current": "Pharmacy, Alexandria University",
+        "quote": "The trilingual education at DILS gave me an edge in my career. I can now communicate with patients and colleagues in three languages."
+      },
+      {
+        "name": "Hassan El-Din",
+        "graduation": "Class of 2020",
+        "current": "Architecture, MSA University",
+        "quote": "The creative environment at DILS nurtured my passion for design. My teachers encouraged me to think outside the box every day."
+      }
+    ],
+    "outstanding": [
+      {
+        "name": "Ahmed Tarek",
+        "grade": "Preparatory 3",
+        "achievement": "1st Place – National Mathematics Olympiad 2025",
+        "desc": "Ahmed demonstrated exceptional problem-solving skills, competing against over 5,000 students nationwide."
+      },
+      {
+        "name": "Malak Ibrahim",
+        "grade": "Primary 6",
+        "achievement": "Best Young Author Award – Delta Region 2025",
+        "desc": "Malak's trilingual short story collection was recognized for its creativity and linguistic excellence."
+      },
+      {
+        "name": "Omar Fathy",
+        "grade": "Preparatory 2",
+        "achievement": "Gold Medal – Regional Science Fair 2025",
+        "desc": "Omar's innovative water purification project earned the top prize at the Dakahlia Science Fair."
+      },
+      {
+        "name": "Hana Khaled",
+        "grade": "Primary 5",
+        "achievement": "DELF A2 Certification – Youngest Achiever",
+        "desc": "Hana became the youngest student in the school's history to achieve the DELF A2 French language certification."
+      },
+      {
+        "name": "Yassin Adel",
+        "grade": "Preparatory 3",
+        "achievement": "National Swimming Championship – Silver Medal",
+        "desc": "Yassin represented DILS at the national level, earning silver in the 100m freestyle for his age group."
+      },
+      {
+        "name": "Farida Nabil",
+        "grade": "Primary 4",
+        "achievement": "Innovation Award – Young Inventors Competition 2025",
+        "desc": "Farida designed a solar-powered classroom fan prototype that impressed judges with its practicality and creativity."
+      },
+      {
+        "name": "Ziad El-Sharkawy",
+        "grade": "Preparatory 1",
+        "achievement": "1st Place – Regional German Language Contest",
+        "desc": "Ziad's fluency and presentation skills earned him the top spot among 300 students from across the Delta region."
+      },
+      {
+        "name": "Salma Mostafa",
+        "grade": "Primary 6",
+        "achievement": "Best Young Performer – National Arts Festival",
+        "desc": "Salma's piano recital captivated audiences and judges at the annual National Arts Festival in Cairo."
+      },
+      {
+        "name": "Adham Samy",
+        "grade": "Preparatory 2",
+        "achievement": "1st Place – National Robotics Challenge 2025",
+        "desc": "Adham led his team to victory by designing an autonomous robot that completed all challenge tasks in record time."
+      },
+      {
+        "name": "Nada Hassan",
+        "grade": "Primary 5",
+        "achievement": "Top Reader – National Reading Marathon 2025",
+        "desc": "Nada read and reviewed over 45 books in three languages during the academic year, earning the national top reader title."
+      },
+      {
+        "name": "Kareem Wael",
+        "grade": "Preparatory 3",
+        "achievement": "Community Hero Award – Dakahlia Governorate",
+        "desc": "Kareem organized a charity drive that collected over 2,000 school supplies for underprivileged students in the region."
+      },
+      {
+        "name": "Lina Amr",
+        "grade": "Primary 4",
+        "achievement": "Gold Medal – National Art Competition 2025",
+        "desc": "Lina's painting 'My Delta' was selected as the best artwork among 1,500 entries from schools across Egypt."
+      }
+    ]
+  },
+  "notFound": {
+    "message": "Oops! Page not found",
+    "returnHome": "Return to Home"
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "programs": "Programme",
+    "admissions": "Aufnahme",
+    "campusLife": "Campusleben",
+    "news": "Neuigkeiten & Veranstaltungen",
+    "contact": "Kontakt",
+    "enroll": "Jetzt einschreiben"
+  },
+  "footer": {
+    "tagline": "Wo kleine Linguisten wachsen. Weltklasse-Mehrsprachbildung von Anfang an.",
+    "quickLinks": "Schnelllinks",
+    "links": {
+      "about": "Über uns",
+      "programs": "Programme",
+      "admissions": "Aufnahme",
+      "campusLife": "Campusleben",
+      "news": "Neuigkeiten & Veranstaltungen",
+      "contact": "Kontakt",
+      "parentResources": "Ressourcen für Eltern",
+      "gallery": "Galerie",
+      "alumni": "Alumni & herausragende Schüler"
+    },
+    "programs": "Programme",
+    "programList": {
+      "primary": "Grundschule",
+      "middle": "Mittelschule",
+      "high": "Oberschule",
+      "ib": "IB-Diplom"
+    },
+    "contactInfo": "Kontaktinformationen",
+    "address": "35211 Delta Language Schools – Talkha – Dakhlia – Ägypten",
+    "hours": "So – Do: 08:00 – 15:00",
+    "copyright": "© {{year}} Delta International Language Schools. Alle Rechte vorbehalten.",
+    "brandName": "Delta Internationale Sprachschulen"
+  },
+  "index": {
+    "heroBadge": "✨ Wo kleine Linguisten wachsen",
+    "heroTitle": "Entdecke eine Welt der",
+    "heroTitleHighlight": "Sprachen",
+    "heroDesc": "Schenken Sie Ihrem Kind die Gabe der Sprache. Unsere spielbasierten KG- und Grundschulprogramme machen das Lernen von Englisch, Französisch und Deutsch zu einem spannenden Abenteuer!",
+    "enrollToday": "Heute einschreiben",
+    "ourPrograms": "Unsere Programme",
+    "stats": {
+      "coreLanguages": "Kernsprachen",
+      "nationalities": "Nationalitäten",
+      "teacherRatio": "Lehrer-Schüler-Verhältnis",
+      "funGuaranteed": "Spaß garantiert!"
+    },
+    "whyDILS": "Warum DILS",
+    "whySubtitle": "Wir schaffen einen fröhlichen und unterstützenden Raum, in dem Kinder ihre Sprachfähigkeiten auf natürliche Weise beim Spielen und Entdecken entwickeln.",
+    "features": {
+      "multilingual": {
+        "title": "Mehrsprachige Umgebung",
+        "desc": "Vollständige Immersion in Englisch, Französisch und Deutsch mit muttersprachlichen Lehrkräften."
+      },
+      "playBased": {
+        "title": "Spielbasiertes Lernen",
+        "desc": "Unser Lehrplan basiert auf unterhaltsamen und fesselnden Aktivitäten, die Kinder lieben."
+      },
+      "nurturing": {
+        "title": "Fördernde Pädagogen",
+        "desc": "Leidenschaftliche und erfahrene Lehrkräfte, die sich dem Wachstum und Wohlbefinden Ihres Kindes widmen."
+      },
+      "literacy": {
+        "title": "Früher Schwerpunkt auf Lese- und Schreibkompetenz",
+        "desc": "Entwicklung starker Lese- und Schreibfähigkeiten in mehreren Sprachen von Anfang an."
+      }
+    },
+    "testimonials": {
+      "title": "Was Eltern sagen",
+      "subtitle": "Hören Sie von den Familien, die uns die Bildung ihrer Kinder anvertrauen.",
+      "faqsLink": "FAQs & Interviewleitfaden"
+    },
+    "exploreMore": "Mehr entdecken",
+    "exploreSubtitle": "Erfahren Sie mehr über das Leben bei DILS.",
+    "photoGallery": "Fotogalerie",
+    "photoGalleryDesc": "Durchstöbern Sie über 25 Fotos unserer Schülerinnen und Schüler in Aktion.",
+    "alumniTitle": "Alumni & herausragende Schüler",
+    "alumniDesc": "Lernen Sie unsere stolzen Absolventen und herausragenden Leistungsträger kennen.",
+    "ctaTitle": "Starten Sie das Sprachabenteuer Ihres Kindes!",
+    "ctaDesc": "Erleben Sie unsere lebendigen Klassenräume und lernen Sie unsere großartigen Lehrkräfte kennen. Vereinbaren Sie eine Führung oder schreiben Sie sich noch heute ein!",
+    "enrollNow": "Jetzt einschreiben",
+    "scheduleATour": "Führung vereinbaren",
+    "testimonialsList": [
+      {
+        "name": "Fatma El-Sayed",
+        "grade": "KG2 Elternteil",
+        "text": "Mein Kind hat ein beträchtliches Selbstbewusstsein in der englischen Sprechweise aufgebaut. Sehr empfehlenswert."
+      },
+      {
+        "name": "Ahmed Hassan",
+        "grade": "Grundschule 3 Elternteil",
+        "text": "Mein Kind freut sich jeden Morgen sehr auf die Schule. Eine perfekte Kombination aus Spaß und Lernen."
+      },
+      {
+        "name": "Mona Khalil",
+        "grade": "Vorbereitungsschule 1 Elternteil",
+        "text": "Wir konnten riesige Fortschritte im Erlernen aller drei Sprachen erkennen. Das Setting in der Schule ist hervorragend."
+      },
+      {
+        "name": "Heba Mostafa",
+        "grade": "KG1 Elternteil",
+        "text": "Wir haben uns von Tag 1 an willkommen gefühlt. Die Schulgemeinschaft überschreitet unsere Erwartungen vollends."
+      },
+      {
+        "name": "Omar Farouk",
+        "grade": "Grundschule 5 Elternteil",
+        "text": "Die fantastischen Deutschkenntnisse meines Sohnes verblüfft unsere ganze Familie. Super!"
+      }
+    ]
+  },
+  "about": {
+    "pageTitle": "Über DILS",
+    "pageSubtitle": "Wir sind ein engagiertes Team von Pädagogen, das sich dafür einsetzt, Sprachlernen zu einem freudigen und natürlichen Teil der Kindheit zu machen.",
+    "schoolDirector": "Schulleiter",
+    "directorName": "Dr. Galal El-Far",
+    "directorTitle": "Generaldirektor der Delta International Language Schools",
+    "directorBio1": "Dr. Galal El-Far ist ein angesehener Pädagoge mit über 25 Jahren Erfahrung im Bereich der internationalen Bildung. Er besitzt einen Doktortitel in Bildungsleitung von der Universität Kairo und hat seine Laufbahn der Förderung mehrsprachiger Bildung in Ägypten gewidmet.",
+    "directorBio2": "Bevor er DILS gründete, war Dr. El-Far als leitender Bildungsberater für das Bildungsministerium tätig und bekleidete Führungspositionen an mehreren renommierten internationalen Schulen in der Delta-Region. Seine Vision, eine Schule zu schaffen, in der Kinder durch immersives, spielbasiertes Lernen mehrere Sprachen beherrschen können, führte zur Gründung von DILS.",
+    "directorBio3": "Unter seiner Leitung hat sich DILS zu einer der angesehensten Sprachschulen in Dakahlia entwickelt, bekannt für ihren innovativen Lehrplan, ihr hervorragendes Kollegium und ihr Engagement für die Förderung vielseitiger, global denkender Schülerinnen und Schüler. Dr. El-Far inspiriert weiterhin sowohl die Lernenden als auch das Personal mit seiner Leidenschaft für Exzellenz in der Bildung.",
+    "ourMission": "Unsere Mission",
+    "missionTitle": "DILS-Leitbild",
+    "missionIntro": "Einen Bürger zu entwickeln, der:",
+    "missionItems": [
+      "den Grundsätzen und edlen Werten unserer Gesellschaft verpflichtet ist.",
+      "ein Teamplayer ist, der andere respektiert und mit ihnen kommuniziert.",
+      "sich seiner Rechte, Pflichten und Verantwortlichkeiten bewusst ist.",
+      "ein selbstgesteuerter Lernender ist, der kreativ denkt.",
+      "sich in einer sich ständig wandelnden Welt zurechtfindet und den technologischen Fortschritt aufnimmt."
+    ],
+    "visionTitle": "DILS-Vision",
+    "visionText": "Unsere Schulen streben danach, unter anderen Privatschulen eine herausragende Stellung einzunehmen, indem sie Qualitätsstandards auf verschiedenen Stufen umsetzen und aktiv mit Eltern sowie zivilgesellschaftlichen Organisationen kommunizieren.",
+    "values": {
+      "joyful": {
+        "title": "Freudiges Lernen",
+        "desc": "Wir glauben, dass Lernen jeden einzelnen Tag ein glückliches und spannendes Abenteuer sein sollte."
+      },
+      "global": {
+        "title": "Globale Gemeinschaft",
+        "desc": "Wir feiern Vielfalt und fördern Freundschaften zwischen Kindern aus der ganzen Welt."
+      },
+      "curiosity": {
+        "title": "Neugier & Kreativität",
+        "desc": "Wir ermutigen Kinder, Fragen zu stellen, Ideen zu erkunden und sich auszudrücken."
+      }
+    }
+  },
+  "programs": {
+    "pageTitle": "Schulprogramm",
+    "pageSubtitle": "Weltklasse-Bildung vom Kindergarten bis zur Sekundarstufe, die Schülerinnen und Schüler auf Erfolg in einer globalen Gesellschaft vorbereitet.",
+    "learnMore": "Mehr erfahren",
+    "subjectAreas": "Fachbereiche",
+    "subjectSubtitle": "Umfassender Lehrplan, der alle wesentlichen Disziplinen mit fachkundigem Unterricht und modernen Einrichtungen abdeckt.",
+    "facilitiesTitle": "Modernste Einrichtungen",
+    "facilitiesDesc": "Unser Campus verfügt über hochmoderne Einrichtungen, die das Lernen in allen Disziplinen fördern.",
+    "facilitiesList": [
+      "Moderne Naturwissenschafts- und Computerlabore",
+      "Umfangreiche Bibliothek und Forschungszentrum",
+      "Professionelle Kunst- und Musikstudios",
+      "Sportanlagen auf olympischem Niveau"
+    ],
+    "campusTour": "Campusführung",
+    "programs": {
+      "primary": {
+        "age": "Alter 5–11",
+        "title": "Grundschule",
+        "desc": "Grundlegende Schuljahre mit Schwerpunkt auf Lese-, Schreib- und Rechenkompetenz sowie sozialer Entwicklung durch forschendes Lernen.",
+        "features": [
+          "Cambridge Primary",
+          "Zweisprachige Bildung",
+          "STEAM-Integration",
+          "Charakterentwicklung"
+        ]
+      },
+      "middle": {
+        "age": "Alter 11–14",
+        "title": "Mittelschule",
+        "desc": "Umfassender Lehrplan zur Vorbereitung der Schülerinnen und Schüler auf weiterführende Studien mit Schwerpunkt auf kritischem Denken.",
+        "features": [
+          "Cambridge Lower Secondary",
+          "Projektbasiertes Lernen",
+          "Führungsprogramme",
+          "Globale Perspektiven"
+        ]
+      },
+      "high": {
+        "age": "Alter 14–16",
+        "title": "Oberschule",
+        "desc": "Anspruchsvolles akademisches Programm mit vielfältigen Fächeroptionen und Schwerpunkt auf der Vorbereitung auf die Universität.",
+        "features": [
+          "IGCSE-Lehrplan",
+          "Fortgeschrittene Naturwissenschaften",
+          "Geisteswissenschaften & Kunst",
+          "Studien- und Berufsberatung"
+        ]
+      },
+      "ib": {
+        "age": "Alter 16–18",
+        "title": "IB-Diplom",
+        "desc": "International anerkanntes Programm zur Entwicklung vielseitiger Schülerinnen und Schüler, die auf führende Universitäten vorbereitet sind.",
+        "features": [
+          "6 Fächergruppen",
+          "Erweiterte Facharbeit",
+          "Theorie des Wissens",
+          "CAS-Aktivitäten"
+        ]
+      }
+    },
+    "subjects": {
+      "languages": {
+        "label": "Sprachen",
+        "stat": "8 Sprachen"
+      },
+      "math": {
+        "label": "Mathematik",
+        "stat": "Alle Stufen"
+      },
+      "sciences": {
+        "label": "Naturwissenschaften",
+        "stat": "Laborbasiert"
+      },
+      "arts": {
+        "label": "Kunst",
+        "stat": "Visuell & Darstellend"
+      },
+      "music": {
+        "label": "Musik",
+        "stat": "Einzel- & Gruppenunterricht"
+      },
+      "social": {
+        "label": "Sozialkunde",
+        "stat": "Globaler Fokus"
+      }
+    }
+  },
+  "admissions": {
+    "pageTitle": "Aufnahme",
+    "pageSubtitle": "Beginnen Sie Ihre Reise mit den Delta International Language Schools. Wir heißen Schülerinnen und Schüler aller Hintergründe und Nationalitäten willkommen.",
+    "processTitle": "Aufnahmeverfahren",
+    "processSubtitle": "Unser optimierter Aufnahmeprozess erleichtert Familien den Beitritt zu unserer Gemeinschaft.",
+    "steps": {
+      "submit": {
+        "title": "Bewerbung einreichen",
+        "desc": "Füllen Sie unser Online-Bewerbungsformular mit den erforderlichen Unterlagen aus."
+      },
+      "schedule": {
+        "title": "Bewertung terminieren",
+        "desc": "Buchen Sie einen Bewertungstermin, der für Ihre Familie passend ist."
+      },
+      "campus": {
+        "title": "Campusbesuch",
+        "desc": "Besichtigen Sie unsere Einrichtungen und treffen Sie unser Aufnahmeteam."
+      },
+      "decision": {
+        "title": "Entscheidung erhalten",
+        "desc": "Erhalten Sie Ihre Aufnahmeentscheidung innerhalb von 2 Wochen."
+      }
+    },
+    "requiredDocs": "Erforderliche Unterlagen",
+    "docsIntro": "Bitte bereiten Sie die folgenden Unterlagen für Ihre Bewerbung vor:",
+    "documents": [
+      "Ausgefülltes Bewerbungsformular",
+      "Kopie der Geburtsurkunde",
+      "Vorherige Schulzeugnisse (letzte 2 Jahre)",
+      "Passfotos",
+      "Krankenunterlagen und Impfbescheinigung",
+      "Ausweis der Eltern/Erziehungsberechtigten"
+    ],
+    "rollingAdmissions": "Laufende Aufnahme",
+    "rollingDesc": "Bewerbungen werden ganzjährig angenommen",
+    "financialAid": "Finanzielle Unterstützung",
+    "financialDesc": "Stipendien verfügbar",
+    "inquiryForm": "Anfrageformular",
+    "parentName": "Name des Elternteils/Erziehungsberechtigten *",
+    "email": "E-Mail-Adresse *",
+    "phone": "Telefonnummer *",
+    "studentName": "Name des Schülers/der Schülerin *",
+    "gradeLevel": "Klassenstufe *",
+    "selectGrade": "Klassenstufe auswählen",
+    "gradePrimary": "Grundschule (Alter 5–11)",
+    "gradeMiddle": "Mittelschule (Alter 11–14)",
+    "gradeHigh": "Oberschule (Alter 14–16)",
+    "gradeIB": "IB-Diplom (Alter 16–18)",
+    "messagePlaceholder": "Fragen oder zusätzliche Informationen...",
+    "message": "Nachricht",
+    "submit": "Anfrage senden",
+    "submitting": "Wird gesendet...",
+    "toastTitle": "Anfrage gesendet!",
+    "toastDesc": "Wir melden uns innerhalb von 48 Stunden bei Ihnen.",
+    "validation": {
+      "parentNameMin": "Der Name des Elternteils muss mindestens 3 Zeichen lang sein",
+      "emailInvalid": "Ungültige E-Mail-Adresse",
+      "phoneMin": "Die Telefonnummer muss mindestens 10 Ziffern enthalten",
+      "phoneMax": "Die Telefonnummer darf maximal 15 Ziffern enthalten",
+      "studentNameMin": "Der Name des Schülers/der Schülerin muss mindestens 3 Zeichen lang sein",
+      "gradeRequired": "Bitte wählen Sie eine Klassenstufe aus"
+    }
+  },
+  "campusLife": {
+    "pageTitle": "Campusleben",
+    "pageSubtitle": "Eine lebendige Gemeinschaft, in der Schülerinnen und Schüler wachsen, Leidenschaften entdecken und lebenslange Erinnerungen schaffen.",
+    "photoAlbum": "Fotoalbum",
+    "photoSubtitle": "Entdecken Sie Momente aus unserem Campusleben.",
+    "photos": "Fotos",
+    "activitiesBadge": "100+ Aktivitäten & Clubs",
+    "activitiesTitle": "Außerschulische Aktivitäten",
+    "activitiesSubtitle": "Entdecken Sie Ihre Leidenschaften und entwickeln Sie neue Fähigkeiten durch unser vielfältiges Angebot an Aktivitäten.",
+    "activities": {
+      "performingArts": {
+        "title": "Darstellende Künste",
+        "desc": "Orchester-, Chor-, Theater- und Tanzprogramme mit regelmäßigen Aufführungen und Wettbewerben."
+      },
+      "visualArts": {
+        "title": "Bildende Kunst",
+        "desc": "Malerei, Skulptur, Fotografie und digitale Kunst in hochmodernen Studios."
+      },
+      "cultural": {
+        "title": "Kulturelle Clubs",
+        "desc": "Vielfalt feiern durch kulturelle Veranstaltungen, Sprachclubs und internationale Festivals."
+      },
+      "stem": {
+        "title": "MINT-Clubs",
+        "desc": "Robotik, Programmierung, Wissenschaftsolympiaden und Innovationswettbewerbe für zukünftige Führungspersönlichkeiten."
+      },
+      "community": {
+        "title": "Gemeinnützige Arbeit",
+        "desc": "Etwas bewirken durch Freiwilligenprogramme und Initiativen zur sozialen Verantwortung."
+      },
+      "sportsAthletics": {
+        "title": "Sport & Leichtathletik",
+        "desc": "Umfassendes Sportprogramm mit Fußball, Basketball, Schwimmen sowie Leichtathletik."
+      },
+      "reading": {
+        "title": "Leseclub",
+        "desc": "Förderung der Leseliebe durch Buchbesprechungen, Erzählsitzungen und Autorenbesuche."
+      },
+      "media": {
+        "title": "Medien & Journalismus",
+        "desc": "Von Schülerinnen und Schülern geleitete Zeitung, Fotoclub und Videoproduktion für Schulveranstaltungen und Projekte."
+      },
+      "environment": {
+        "title": "Umweltclub",
+        "desc": "Gartenprojekte, Recycling-Initiativen und Naturerkundung zur Förderung umweltbewusster Bürger."
+      }
+    },
+    "albums": [
+      "Schultag",
+      "Akademische Exzellenz",
+      "Kreative Künste",
+      "Sport und Leichtathletik",
+      "Gemeinschaftsveranstaltungen",
+      "Campus Ansichten",
+      "Kunst und Kreativität",
+      "MINT und Innovation",
+      "Wassersportprogramm"
+    ]
+  },
+  "news": {
+    "pageTitle": "Neuigkeiten & Veranstaltungen",
+    "pageSubtitle": "Was passiert bei DILS? Entdecken Sie unsere neuesten Geschichten und Abenteuer.",
+    "readMore": "Mehr lesen →",
+    "articles": [
+      {
+        "category": "Campus-Veranstaltungen",
+        "date": "25. Oktober 2025",
+        "title": "Show-and-Tell Event",
+        "desc": "Schüler der ersten Klasse präsentierten Gegenstände in englischer Sprache."
+      },
+      {
+        "category": "Schulnachrichten",
+        "date": "15. Oktober 2025",
+        "title": "Neuer Schulgarten",
+        "desc": "Die Kindergartenklassen haben ein neues Gartenprojekt gestartet."
+      },
+      {
+        "category": "Aufführungen",
+        "date": "28. September 2025",
+        "title": "Grundschüler brillieren im Theaterstück",
+        "desc": "Das originelle mehrsprachige Theaterstück wurde erfolgreich aufgeführt!"
+      },
+      {
+        "category": "Sport",
+        "date": "10. September 2025",
+        "title": "Jährliche Sportmeisterschaft",
+        "desc": "Unsere Schüler gewannen Medaillen in Basketball, Fußball und Leichtathletik."
+      },
+      {
+        "category": "Akademisch",
+        "date": "30. August 2025",
+        "title": "Gewinner der Wissenschaftsmesse",
+        "desc": "Innovative Projekte wurden von der Jury ausgezeichnet."
+      },
+      {
+        "category": "Campus-Veranstaltungen",
+        "date": "15. August 2025",
+        "title": "Willkommensfeier",
+        "desc": "Ein Tag voller Spiele und Aktivitäten für alle Klassen."
+      },
+      {
+        "category": "Kunst & Kultur",
+        "date": "20. Juli 2025",
+        "title": "Kunstausstellung",
+        "desc": "Ein Fest der kulturellen Vielfalt und des kreativen Ausdrucks."
+      },
+      {
+        "category": "Abschluss",
+        "date": "30. Juni 2025",
+        "title": "Abschlusszeremonie 2025",
+        "desc": "Feierliche Übergabe der Zeugnisse an die Absolventen."
+      },
+      {
+        "category": "Kulturveranstaltungen",
+        "date": "15. Juni 2025",
+        "title": "Feier zum Internationalen Tag",
+        "desc": "Schüler in traditioneller Kleidung feierten im Namen der Vielfalt."
+      }
+    ]
+  },
+  "contact": {
+    "pageTitle": "Kontaktieren Sie uns",
+    "pageSubtitle": "Wir freuen uns, von Ihnen zu hören. Kontaktieren Sie uns, um mehr über unsere Schulen zu erfahren.",
+    "visitUs": "Besuchen Sie uns",
+    "callUs": "Rufen Sie uns an",
+    "emailUs": "Schreiben Sie uns",
+    "officeHours": "Bürozeiten",
+    "officeHoursDetail": "Sonntag – Donnerstag 08:00 bis 15:00 Uhr",
+    "sendMessage": "Senden Sie uns eine Nachricht",
+    "fullName": "Vollständiger Name *",
+    "email": "E-Mail-Adresse *",
+    "phone": "Telefonnummer",
+    "subject": "Betreff *",
+    "selectSubject": "Betreff auswählen",
+    "subjectAdmissions": "Aufnahmeanfrage",
+    "subjectTour": "Anfrage für Campusführung",
+    "subjectPrograms": "Programminformationen",
+    "subjectGeneral": "Allgemeine Frage",
+    "subjectOther": "Sonstiges",
+    "messageLabel": "Nachricht *",
+    "messagePlaceholder": "Wie können wir Ihnen helfen?",
+    "send": "Nachricht senden",
+    "sending": "Wird gesendet...",
+    "toastTitle": "Nachricht gesendet!",
+    "toastDesc": "Wir antworten innerhalb von 24 Stunden.",
+    "findUs": "So finden Sie uns",
+    "scheduleVisit": "Besuch planen",
+    "scheduleDesc": "Erleben Sie unseren Campus aus erster Hand! Vereinbaren Sie eine persönliche Führung, um unser Kollegium kennenzulernen, unsere Einrichtungen zu besichtigen und zu sehen, warum DILS die richtige Wahl für Ihre Familie ist.",
+    "bookTour": "Campusführung buchen"
+  },
+  "enroll": {
+    "pageTitle": "Einschreibung & Gebühren",
+    "pageSubtitle": "Sehen Sie Stundenpläne, Schulgebühren und Zahlungsfristen für jede Klassenstufe an den Delta International Language Schools ein.",
+    "weeklySchedule": "Wochenplan",
+    "subject": "Fach",
+    "periodsPerWeek": "Stunden / Woche",
+    "total": "Gesamt",
+    "tuitionFees": "Schulgebühren & Kosten",
+    "paymentDeadlines": "Zahlungsfristen",
+    "applyNow": "Jetzt bewerben für",
+    "grades": {
+      "kg": {
+        "label": "KG",
+        "fullName": "Kindergarten (Alter 4–6)"
+      },
+      "primary": {
+        "label": "Grundschule",
+        "fullName": "Grundschule (Alter 6–12)"
+      },
+      "preparatory": {
+        "label": "Vorbereitungsstufe",
+        "fullName": "Vorbereitungsstufe (Alter 12–15)"
+      },
+      "secondary": {
+        "label": "Sekundarstufe",
+        "fullName": "Sekundarstufe (Alter 15–18)"
+      }
+    },
+    "feeLabels": {
+      "tuition": "Schulgeld",
+      "registration": "Anmeldung",
+      "books": "Bücher",
+      "uniform": "Uniform",
+      "bus": "Bus"
+    },
+    "deadlines": {
+      "earlyBird": {
+        "label": "Frühbucher-Anmeldung",
+        "note": "10 % Rabatt auf das Schulgeld"
+      },
+      "regular": {
+        "label": "Reguläre Anmeldung",
+        "note": "Es gelten die Standardgebühren"
+      },
+      "firstInstallment": {
+        "label": "Erste Rate fällig",
+        "note": "50 % des Schulgelds"
+      },
+      "secondInstallment": {
+        "label": "Zweite Rate fällig",
+        "note": "Verbleibende 50 %"
+      }
+    },
+    "subjects": {
+      "Arabic Language": "Arabische Sprache",
+      "English Language": "Englische Sprache",
+      "French / German": "Französisch / Deutsch",
+      "Mathematics": "Mathematik",
+      "Arts & Crafts": "Kunst & Handwerk",
+      "Physical Education": "Sportunterricht",
+      "Music & Movement": "Musik & Bewegung",
+      "Free Play / Discovery": "Freies Spielen / Entdeckung",
+      "Science": "Naturwissenschaften",
+      "Social Studies": "Gesellschaftslehre",
+      "ICT": "Informatik",
+      "Art & Music": "Kunst & Musik",
+      "Science (Physics, Chemistry, Biology)": "Naturwissenschaften (Physik, Chemie, Biologie)",
+      "Physics": "Physik",
+      "Chemistry": "Chemie",
+      "Biology": "Biologie",
+      "Social Studies / Philosophy": "Gesellschaftslehre / Philosophie"
+    },
+    "days": {
+      "Sunday – Thursday": "Sonntag – Donnerstag"
+    },
+    "optional": "(optional)",
+    "dates": {
+      "march31": "31. März 2026",
+      "june15": "15. Juni 2026",
+      "august1": "1. August 2026",
+      "december1": "1. Dezember 2026"
+    }
+  },
+  "parentResources": {
+    "pageTitle": "Ressourcen für Eltern",
+    "pageSubtitle": "Häufig gestellte Fragen und alles, was Sie über den Ablauf des Elterngesprächs wissen müssen.",
+    "interviewTitle": "Vorbereitung auf das Elterngespräch",
+    "interviewDesc": "Im Rahmen unseres Aufnahmeverfahrens führen wir ein kurzes Gespräch mit den Eltern, um die Werte Ihrer Familie und die Bedürfnisse Ihres Kindes besser zu verstehen. Nachfolgend finden Sie die Arten von Fragen, die Sie erwarten können.",
+    "faqTitle": "Häufig gestellte Fragen",
+    "categories": {
+      "family": {
+        "title": "Familiärer Hintergrund",
+        "questions": [
+          "Können Sie uns etwas über Ihre Familienstruktur und Ihr häusliches Umfeld erzählen?",
+          "Welche Sprachen werden zu Hause gesprochen?",
+          "Wie würden Sie die Beziehung Ihres Kindes zu Geschwistern oder anderen Familienmitgliedern beschreiben?"
+        ]
+      },
+      "development": {
+        "title": "Entwicklung des Kindes",
+        "questions": [
+          "Was sind die Stärken Ihres Kindes und in welchen Bereichen könnte es Unterstützung benötigen?",
+          "Hat Ihr Kind besondere Bedürfnisse oder gesundheitliche Bedingungen, die wir kennen sollten?",
+          "Wie interagiert Ihr Kind mit anderen Kindern in sozialen Situationen?"
+        ]
+      },
+      "expectations": {
+        "title": "Bildungserwartungen",
+        "questions": [
+          "Warum haben Sie sich für die Delta International Language Schools für Ihr Kind entschieden?",
+          "Welche Erwartungen haben Sie an die Bildung und Entwicklung Ihres Kindes?",
+          "Wie planen Sie, das Lernen Ihres Kindes zu Hause zu unterstützen?"
+        ]
+      },
+      "values": {
+        "title": "Werte & Disziplin",
+        "questions": [
+          "Welche Werte sind für Ihre Familie am wichtigsten?",
+          "Wie gehen Sie zu Hause mit Disziplin und Verhaltensherausforderungen um?",
+          "Welche Rolle sollten Eltern Ihrer Meinung nach im Schulleben eines Kindes spielen?"
+        ]
+      }
+    },
+    "faqs": [
+      {
+        "q": "Welche Sprachen werden an den Delta International Language Schools unterrichtet?",
+        "a": "Wir bieten vollständige Immersion in Englisch, Französisch und Deutsch vom Kindergarten bis zur Sekundarstufe. Muttersprachliche Lehrkräfte leiten jedes Sprachprogramm, um eine authentische Sprachentwicklung sicherzustellen."
+      },
+      {
+        "q": "Wie ist das Schüler-Lehrer-Verhältnis?",
+        "a": "Wir halten ein Verhältnis von 1:6 zwischen Lehrkräften und Schülerinnen bzw. Schülern aufrecht, um individuelle Aufmerksamkeit und ein förderndes Lernumfeld für jedes Kind sicherzustellen."
+      },
+      {
+        "q": "Welchem Lehrplan folgt die Schule?",
+        "a": "Unser Lehrplan verbindet den ägyptischen nationalen Rahmen mit internationalen Standards. Für Schülerinnen und Schüler der Sekundarstufe bieten wir außerdem das IB-Diplomprogramm an, das weltweit anerkannte Abschlüsse ermöglicht."
+      },
+      {
+        "q": "Gibt es außerschulische Aktivitäten?",
+        "a": "Ja! Wir bieten eine breite Palette an Aktivitäten an, darunter Sportteams, Kunst- und Musikprogramme, Wissenschaftsclubs, Debattiergruppen und gemeinnützige Initiativen."
+      },
+      {
+        "q": "Wie sind die Schulzeiten?",
+        "a": "Die Schulzeiten sind Sonntag bis Donnerstag von 08:00 bis 15:00 Uhr. Nachmittagsaktivitäten und Förderunterricht sind bis 16:30 Uhr verfügbar."
+      },
+      {
+        "q": "Wie kann ich den schulischen Fortschritt meines Kindes verfolgen?",
+        "a": "Eltern erhalten Zeugnisse zu jedem Schulabschnitt und haben Zugriff auf unser Elternportal mit Echtzeit-Updates. Außerdem führen wir zweimal pro Schuljahr Elternsprechtage durch."
+      },
+      {
+        "q": "Wird ein Transportservice angeboten?",
+        "a": "Ja, wir bieten sichere und zuverlässige Busdienste in Talkha und den umliegenden Gebieten des Gouvernements Dakahlia an. Routen und Gebühren sind auf Anfrage erhältlich."
+      },
+      {
+        "q": "Wie läuft das Aufnahmeverfahren ab?",
+        "a": "Der Prozess umfasst die Einreichung einer Bewerbung, ein Elterngespräch, eine altersgerechte Schülerbewertung und die Prüfung der Unterlagen. Besuchen Sie unsere Aufnahmeseite für vollständige Informationen."
+      }
+    ]
+  },
+  "gallery": {
+    "pageTitle": "Fotogalerie",
+    "pageSubtitle": "Entdecken Sie Momente voller Freude, Lernen und Entdeckung bei DILS.",
+    "all": "Alle",
+    "photos": [
+      {
+        "title": "Kunstunterricht",
+        "category": "Kunst"
+      },
+      {
+        "title": "Fußballtraining",
+        "category": "Sport"
+      },
+      {
+        "title": "Wissenschaftliches Experiment",
+        "category": "Akademisch"
+      },
+      {
+        "title": "Musikunterricht",
+        "category": "Kunst"
+      },
+      {
+        "title": "Bibliothekszeit",
+        "category": "Akademisch"
+      },
+      {
+        "title": "Theateraufführung",
+        "category": "Kunst"
+      },
+      {
+        "title": "Computerraum",
+        "category": "Technologie"
+      },
+      {
+        "title": "Schulgarten",
+        "category": "Aktivitäten"
+      },
+      {
+        "title": "Schwimmunterricht",
+        "category": "Sport"
+      },
+      {
+        "title": "Abschlusstag",
+        "category": "Veranstaltungen"
+      },
+      {
+        "title": "Robotik-Club",
+        "category": "Technologie"
+      },
+      {
+        "title": "Basketballspiel",
+        "category": "Sport"
+      },
+      {
+        "title": "Museumsausflug",
+        "category": "Aktivitäten"
+      },
+      {
+        "title": "Französischunterricht",
+        "category": "Akademisch"
+      },
+      {
+        "title": "Kunst und Handwerk",
+        "category": "Kunst"
+      },
+      {
+        "title": "Morgenversammlung",
+        "category": "Veranstaltungen"
+      },
+      {
+        "title": "Mittagszeit",
+        "category": "Aktivitäten"
+      },
+      {
+        "title": "Jährlicher Sporttag",
+        "category": "Sport"
+      },
+      {
+        "title": "Feier zum Kulturtag",
+        "category": "Veranstaltungen"
+      },
+      {
+        "title": "Mathematik-Aktivitäten",
+        "category": "Akademisch"
+      },
+      {
+        "title": "Lernen im Klassenzimmer",
+        "category": "Akademisch"
+      },
+      {
+        "title": "Sportliche Aktivitäten",
+        "category": "Sport"
+      },
+      {
+        "title": "Bühnenauftritt",
+        "category": "Kunst"
+      },
+      {
+        "title": "Wissenschaftslabor",
+        "category": "Akademisch"
+      },
+      {
+        "title": "Gemeinschaftsgarten",
+        "category": "Aktivitäten"
+      }
+    ],
+    "categories": {
+      "All": "Alle",
+      "Arts": "Kunst",
+      "Sports": "Sport",
+      "Academics": "Akademisch",
+      "Technology": "Technologie",
+      "Activities": "Aktivitäten",
+      "Events": "Veranstaltungen"
+    }
+  },
+  "alumni": {
+    "pageTitle": "Alumni & herausragende Schüler",
+    "pageSubtitle": "Wir feiern die Erfolge unserer heutigen und ehemaligen Schülerinnen und Schüler.",
+    "alumniTitle": "Unsere stolzen Alumni",
+    "alumniSubtitle": "DILS-Absolventen zeichnen sich an führenden Universitäten und in Karrieren auf der ganzen Welt aus.",
+    "graduatesSince": "Absolventen seit der Gründung",
+    "outstandingTitle": "Herausragende Schüler",
+    "outstandingSubtitle": "Anerkennung außergewöhnlicher Talente und Leistungen in den Bereichen Wissenschaft, Kunst und Sport.",
+    "communityTitle": "Treten Sie unserem Alumni-Netzwerk bei",
+    "communityText1": "Unsere Alumni-Gemeinschaft bleibt durch jährliche Treffen, Mentoring-Programme und gemeinsame Veranstaltungen verbunden. Wir glauben: Einmal DILS-Schüler, immer ein Mitglied der DILS-Familie.",
+    "communityText2": "Alumni sind eingeladen, an Berufsvorträgen teilzunehmen, ihre Erfahrungen mit aktuellen Schülerinnen und Schülern zu teilen und zum Wachstum unserer Schulgemeinschaft beizutragen. Gemeinsam inspirieren wir weiterhin die nächste Generation von Führungspersönlichkeiten.",
+    "students": [
+      {
+        "name": "Youssef El-Masry",
+        "graduation": "Abschlussjahrgang 2018",
+        "current": "Informatik, Universität Kairo",
+        "quote": "Die Schule hat mir das Selbstvertrauen gegeben, meine Träume zu verfolgen."
+      },
+      {
+        "name": "Nour Abdel-Rahman",
+        "graduation": "Abschlussjahrgang 2017",
+        "current": "Betriebswirtschaftslehre, AUC",
+        "quote": "Die Werte und die Disziplin haben mich zu dem gemacht, was ich heute bin."
+      },
+      {
+        "name": "Manar Mostafa",
+        "graduation": "Abschlussjahrgang 2019",
+        "current": "Ingenieurwesen, Ain Shams Universität",
+        "quote": "Der Gewinn beim Wissenschaftswettbewerb war ein Wendepunkt."
+      },
+      {
+        "name": "Sara El-Sayed",
+        "graduation": "Abschlussjahrgang 2016",
+        "current": "Medizin, Universität Mansoura",
+        "quote": "Das starke akademische Fundament hat mich vorbereitet."
+      },
+      {
+        "name": "Amira Soliman",
+        "graduation": "Abschlussjahrgang 2015",
+        "current": "Pharmazie, Universität Alexandria",
+        "quote": "Die dreisprachige Ausbildung hat mir neue Karrieremöglichkeiten eröffnet."
+      },
+      {
+        "name": "Hassan El-Din",
+        "graduation": "Abschlussjahrgang 2020",
+        "current": "Architektur, MSA Universität",
+        "quote": "Das kreative Umfeld hat meine Leidenschaft fürs Design geweckt."
+      }
+    ],
+    "outstanding": [
+      {
+        "name": "Ahmed Tarek",
+        "grade": "Vorbereitungsschule 3",
+        "achievement": "1. Platz - Mathematik",
+        "desc": "Er demonstrierte bemerkenswerte Problemlösungskompetenzen gegen 5000 Schüler."
+      },
+      {
+        "name": "Malak Ibrahim",
+        "grade": "Grundschule 6",
+        "achievement": "Preis für junge Autoren",
+        "desc": "Ihre Kurzgeschichte in drei Sprachen zeichnete sich durch Kreativität aus."
+      },
+      {
+        "name": "Omar Fathy",
+        "grade": "Vorbereitungsschule 2",
+        "achievement": "Goldmedaille - Wissenschaftsmesse",
+        "desc": "Sein innovatives Wasserreinigungsprojekt gewann den ersten Platz."
+      },
+      {
+        "name": "Hana Khaled",
+        "grade": "Grundschule 5",
+        "achievement": "DELF A2 Zertifikat",
+        "desc": "Jüngste Schülerin der Schulgeschichte, die das DELF A2 Zertifikat erhielt."
+      },
+      {
+        "name": "Yassin Adel",
+        "grade": "Vorbereitungsschule 3",
+        "achievement": "Schwimmmeisterschaft",
+        "desc": "Er vertrat die Schule auf nationaler Ebene und gewann Silber."
+      },
+      {
+        "name": "Farida Nabil",
+        "grade": "Grundschule 4",
+        "achievement": "Innovationspreis",
+        "desc": "Sie entwarf einen solarbetriebenen Ventilator für das Klassenzimmer."
+      },
+      {
+        "name": "Ziad El-Sharkawy",
+        "grade": "Vorbereitungsschule 1",
+        "achievement": "1. Platz - Deutscher Sprachwettbewerb",
+        "desc": "Seine fließenden Sprachkenntnisse brachten ihm den 1. Platz ein."
+      },
+      {
+        "name": "Salma Mostafa",
+        "grade": "Grundschule 6",
+        "achievement": "Beste junge Darstellerin",
+        "desc": "Ihr Klaviervortrag fesselte Publikum und Jury im nationalen Kunstfestival."
+      },
+      {
+        "name": "Adham Samy",
+        "grade": "Vorbereitungsschule 2",
+        "achievement": "1. Platz - Robotik",
+        "desc": "Er führte sein Team in Rekordzeit zum Sieg beim Robotikwettbewerb."
+      },
+      {
+        "name": "Nada Hassan",
+        "grade": "Grundschule 5",
+        "achievement": "Top Leserin 2025",
+        "desc": "Las über 45 Bücher in drei Sprachen innerhalb eines Schuljahres."
+      },
+      {
+        "name": "Kareem Wael",
+        "grade": "Vorbereitungsschule 3",
+        "achievement": "Community Hero",
+        "desc": "Organisierte mehr als 2000 Schulmaterialien für bedürftige Kinder."
+      },
+      {
+        "name": "Lina Amr",
+        "grade": "Grundschule 4",
+        "achievement": "Goldmedaille - Kunst",
+        "desc": "Ihr Bild wurde als bestes Kunstwerk von 1500 Einsendungen ausgewählt."
+      }
+    ]
+  },
+  "notFound": {
+    "message": "Ups! Seite nicht gefunden",
+    "returnHome": "Zurück zur Startseite"
+  }
+}
