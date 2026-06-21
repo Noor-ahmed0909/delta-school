@@ -98,7 +98,7 @@ const News = () => {
 
   return (
     <>
-      <SEO title="News & Events | Delta International Language Schools" description="Stay updated with the latest news, announcements, and upcoming events at Delta International Language Schools." />
+      <SEO title="News & Events | Delta International Language Schools" description="Delta International Language Schools - Stay updated with the latest news, announcements, and upcoming events at Delta International Language Schools." />
       <Layout>
       <motion.div
         initial={{ opacity: 0, y: -24 }}

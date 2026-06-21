@@ -70,7 +70,7 @@ const ParentResources = () => {
 
   return (
     <>
-      <SEO title="Parent Resources | Delta International Language Schools" description="Access important resources, portals, and guides for parents of students at Delta International Language Schools." />
+      <SEO title="Parent Resources | Delta International Language Schools" description="Delta International Language Schools - Access important resources, portals, and guides for parents of students at Delta International Language Schools." />
       <Layout>
       <motion.div
         initial={{ opacity: 0, y: -24 }}

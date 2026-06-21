@@ -93,7 +93,7 @@ const Gallery = () => {
 
   return (
     <>
-      <SEO title="Gallery | Delta International Language Schools" description="View our photo gallery to see the exciting events, activities, and facilities at Delta International Language Schools." />
+      <SEO title="Gallery | Delta International Language Schools" description="Delta International Language Schools - View our photo gallery to see the exciting events, activities, and facilities at Delta International Language Schools." />
       <Layout>
       <motion.div
         initial={{ opacity: 0, y: -24 }}

@@ -102,7 +102,7 @@ const Programs = () => {
 
   return (
     <>
-      <SEO title="Academic Programs | Delta International Language Schools" description="Discover the diverse and comprehensive academic programs offered at Delta International Language Schools from KG to Secondary." />
+      <SEO title="Academic Programs | Delta International Language Schools" description="Delta International Language Schools - Discover the diverse and comprehensive academic programs offered at Delta International Language Schools from KG to Secondary." />
       <Layout>
       <motion.div
         initial={{ opacity: 0, y: -24 }}

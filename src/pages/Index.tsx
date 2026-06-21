@@ -206,7 +206,6 @@ const TestimonialsCarousel = () => {
         </motion.div>
       </div>
     </section>
-    </>
   );
 };
 
@@ -224,7 +223,7 @@ const Index = () => {
 
   return (
     <>
-      <SEO title="Delta International Language Schools | Where Little Linguists Grow" description="Delta International Language Schools offers world-class multilingual education from KG through Secondary. Enroll your child today!" />
+      <SEO title="Delta International Language Schools" description="Delta International Language Schools - offers world-class multilingual education from KG through Secondary. Enroll your child today!" />
       <Layout>
       {/* Hero */}
       <section

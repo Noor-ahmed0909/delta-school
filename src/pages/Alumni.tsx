@@ -124,7 +124,7 @@ const Alumni = () => {
 
   return (
     <>
-      <SEO title="Alumni | Delta International Language Schools" description="Stay connected with the Delta International Language Schools alumni network. Read inspiring stories and join alumni events." />
+      <SEO title="Alumni | Delta International Language Schools" description="Delta International Language Schools - Stay connected with the Delta International Language Schools alumni network. Read inspiring stories and join alumni events." />
       <Layout>
       <motion.div
         initial={{ opacity: 0, y: -24 }}

@@ -81,7 +81,7 @@ const About = () => {
 
   return (
     <>
-      <SEO title="About Us | Delta International Language Schools" description="Learn about the history, mission, and vision of Delta International Language Schools. Discover our commitment to excellence in education." />
+      <SEO title="About Us | Delta International Language Schools" description="Delta International Language Schools - Learn about the history, mission, and vision of Delta International Language Schools. Discover our commitment to excellence in education." />
       <Layout>
       <motion.div initial={{ opacity: 0, y: -24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: "easeOut" }}>
         <PageHeader

@@ -11,7 +11,7 @@ const NotFound = () => {
 
   return (
     <>
-      <SEO title="Page Not Found | Delta International Language Schools" description="The page you are looking for might have been removed had its name changed or is temporarily unavailable." />
+      <SEO title="Page Not Found | Delta International Language Schools" description="Delta International Language Schools - The page you are looking for might have been removed had its name changed or is temporarily unavailable." />
       <div className="flex min-h-screen items-center justify-center bg-muted">
       <div className="text-center">
         <h1 className="mb-4 text-4xl font-bold">404</h1>

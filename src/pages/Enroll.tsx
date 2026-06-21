@@ -223,7 +223,7 @@ const Enroll = () => {
 
   return (
     <>
-      <SEO title="Enroll Now | Delta International Language Schools" description="Start your journey with Delta International Language Schools. Complete the enrollment process for your child today." />
+      <SEO title="Enroll Now | Delta International Language Schools" description="Delta International Language Schools - Start your journey with Delta International Language Schools. Complete the enrollment process for your child today." />
       <Layout>
       <motion.div
         initial={{ opacity: 0, y: -24 }}
