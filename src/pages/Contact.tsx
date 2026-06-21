@@ -103,7 +103,7 @@ const Contact = () => {
 
   return (
     <>
-      <SEO title="Contact Us | Delta International Language Schools" description="Delta International Language Schools - Get in touch with Delta International Language Schools. Find our contact details, location map, and reach out for any inquiries." />
+      <SEO keywords="contact us, school location, inquiries, map, get in touch, Delta International Language Schools" title="Contact Us | Delta International Language Schools" description="Delta International Language Schools - Get in touch with Delta International Language Schools. Find our contact details, location map, and reach out for any inquiries." />
       <Layout>
       <motion.div
         initial={{ opacity: 0, y: -24 }}

@@ -223,7 +223,7 @@ const Index = () => {
 
   return (
     <>
-      <SEO title="Delta International Language Schools" description="Delta International Language Schools - offers world-class multilingual education from KG through Secondary. Enroll your child today!" />
+      <SEO keywords="international language school, multilingual education, kindergarten, secondary school, Delta International Language Schools" title="Delta International Language Schools" description="Delta International Language Schools - offers world-class multilingual education from KG through Secondary. Enroll your child today!" />
       <Layout>
       {/* Hero */}
       <section

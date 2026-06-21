@@ -214,7 +214,7 @@ const Admissions = () => {
 
   return (
     <>
-      <SEO title="Admissions | Delta International Language Schools" description="Delta International Language Schools - Find all the information you need about applying to Delta International Language Schools. Learn about our admissions process and requirements." />
+      <SEO keywords="school admissions, apply, enrollment requirements, admissions process, Delta International Language Schools" title="Admissions | Delta International Language Schools" description="Delta International Language Schools - Find all the information you need about applying to Delta International Language Schools. Learn about our admissions process and requirements." />
       <Layout>
       <motion.div
         initial={{ opacity: 0, y: -24 }}

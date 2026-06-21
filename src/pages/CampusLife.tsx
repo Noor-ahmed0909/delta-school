@@ -101,7 +101,7 @@ const CampusLife = () => {
 
   return (
     <>
-      <SEO title="Campus Life | Delta International Language Schools" description="Delta International Language Schools - Explore the vibrant campus life at Delta International Language Schools. Discover our facilities, clubs, and extracurricular activities." />
+      <SEO keywords="campus life, student activities, extracurricular clubs, school facilities, Delta International Language Schools" title="Campus Life | Delta International Language Schools" description="Delta International Language Schools - Explore the vibrant campus life at Delta International Language Schools. Discover our facilities, clubs, and extracurricular activities." />
       <Layout>
       <motion.div
         initial={{ opacity: 0, y: -24 }}
